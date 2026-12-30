@@ -1,6 +1,16 @@
 {
   "owner": "WarpBuilds",
   "repo": "cache",
-  "version": "",
-  "url": "https://github.com/WarpBuilds/cache"
+  "version": "v2.3.0",
+  "commit_sha": "d13e4f0a470358d8df6ce0fcf7061a08259e6960",
+  "url": "https://github.com/WarpBuilds/cache",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/WarpBuilds/cache/v2.3.0/sha256-307922939f362afbb089c15abb3d8a4203428a58b91a64e4c0231964342106f0.tar.gz",
+    "sha256": "307922939f362afbb089c15abb3d8a4203428a58b91a64e4c0231964342106f0",
+    "size_bytes": 4948521
+  }
 }
